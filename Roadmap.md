@@ -31,6 +31,16 @@ While initial Keel releases focused on building a pluggable framework for trigge
 
 ## 0.5.X
 
-- [ ] Support authenticated Docker registries when polling
-- [ ] AWS ECR registry integration
+- [x] Support authenticated Docker registries when polling
+- [x] AWS ECR registry integration
 - [ ] ...
+
+## 1.0.0
+
+- [ ] Reduce logging
+- [ ] Automated testing against live k8s environment
+
+## 1.0.X
+
+- [ ] Plugin framework
+- [ ] Customisable version parsing 
